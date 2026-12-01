@@ -1,0 +1,43 @@
+body{
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    margin: 0;
+
+}
+
+header{
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.cartelera{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.pelicula{
+    background: white;
+    width: 220px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px #ccc;
+}
+
+.pelicula img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+.pelicula h2{
+    font-size: 20px;
+    padding: 10px;
+}
+
+.pelicula p{
+    padding: 0 10px;
+}
